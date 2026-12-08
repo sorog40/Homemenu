@@ -1,0 +1,21 @@
+{
+  "key.category.homemenu.main": "Home Menu",
+  "key.homemenu.open": "Open menu",
+  "key.homemenu.zoom": "Zoom (hold)",
+  "homemenu.title": "Home Menu",
+  "homemenu.on": "ON",
+  "homemenu.off": "OFF",
+  "homemenu.section.client": "Client features",
+  "homemenu.section.commands": "Quick commands (need operator rights)",
+  "homemenu.fullbright": "Fullbright",
+  "homemenu.autosprint": "Auto-sprint",
+  "homemenu.coords": "Coordinates HUD",
+  "homemenu.fps": "FPS HUD",
+  "homemenu.day": "Day",
+  "homemenu.night": "Night",
+  "homemenu.clear": "Clear weather",
+  "homemenu.rain": "Rain",
+  "homemenu.survival": "Survival",
+  "homemenu.creative": "Creative",
+  "homemenu.done": "Close"
+}

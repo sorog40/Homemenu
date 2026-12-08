@@ -1,0 +1,21 @@
+{
+  "key.category.homemenu.main": "Home Menu",
+  "key.homemenu.open": "Открыть меню",
+  "key.homemenu.zoom": "Зум (удерживать)",
+  "homemenu.title": "Home Menu",
+  "homemenu.on": "ВКЛ",
+  "homemenu.off": "ВЫКЛ",
+  "homemenu.section.client": "Функции клиента",
+  "homemenu.section.commands": "Быстрые команды (нужны права оператора)",
+  "homemenu.fullbright": "Яркость (Fullbright)",
+  "homemenu.autosprint": "Авто-спринт",
+  "homemenu.coords": "HUD: координаты",
+  "homemenu.fps": "HUD: FPS",
+  "homemenu.day": "День",
+  "homemenu.night": "Ночь",
+  "homemenu.clear": "Ясная погода",
+  "homemenu.rain": "Дождь",
+  "homemenu.survival": "Выживание",
+  "homemenu.creative": "Творческий",
+  "homemenu.done": "Закрыть"
+}
